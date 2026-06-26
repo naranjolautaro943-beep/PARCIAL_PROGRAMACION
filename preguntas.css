@@ -1,0 +1,108 @@
+body{
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+.encabezado {
+    padding: 20px;
+    text-align: center;
+}
+.encabezado h1 {
+    margin: 0;
+    font-size: 42px;
+    color: white;
+    letter-spacing: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.encabezado p {
+    margin-top: 8px;
+    font-size: 20px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    margin: 0;
+    
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.caja_general {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    
+}
+.caja_preguntas{
+    height: 250px;
+    box-shadow: 0 8px 32px rgba(23, 4, 4, 0.933);
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 40px;
+    width: 90%;
+    max-width: 700px;
+    background: rgba(255, 255, 255, 0.596);
+    backdrop-filter: blur(12px);
+    border: 0.5px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    color: #fff;
+}
+.caja_preguntas h2 {
+    font-size: 32px;
+    color: black;
+}
+.respuestas {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    width: 100%;   
+}
+.respuestas-boton {
+    height: 80px;
+    border: none;
+    background: #f3f3f3;
+    font-size: 28px;
+    cursor: pointer;
+    transition: 0.2s;
+    width: 50%;
+    background: rgba(255, 255, 255, 0.54);
+    border: 0.5px solid rgba(255, 255, 255, 0.889);
+    border-radius: 12px;
+    color: black;
+    cursor: pointer;
+    transition: background 0.2s;
+    box-shadow: 0 8px 32px rgba(21, 1, 1, 0.922);
+}
+.respuestas-boton:hover {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #999;
+}
+.footer {
+    padding: 40px;
+    text-align: center;
+}
+.footer p {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    font-size: 18px;
+    color: #fdfbfb;
+}
+
+
+
+
+
+
+
+
+
